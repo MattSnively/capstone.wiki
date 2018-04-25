@@ -5,6 +5,7 @@ The goal of this project was to determine which brands who had advertised during
 Files relating to this project can be found in this github repository, in a Google Drive, and ultimately on Prezi (https://prezi.com/view/HUSvwUp2SI4oYW63dSEA/).
 
 Google Drive Folders:
+
 Excel: https://drive.google.com/open?id=1yXeEf2WHS4XBkzKrlVVI11kZF2L-RGzz
 Graphics: https://drive.google.com/open?id=1iRTXVZWrPbKr3lOVDHzE0fpj3rUfK1vK
 Misc: https://drive.google.com/open?id=10kZ1HtzQ0lR5fbzWTbrtTYfcjAFaA-G7
